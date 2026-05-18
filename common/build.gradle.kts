@@ -4,7 +4,7 @@ plugins {
 }
 
 dependencies {
-    implementation(libs.kotlin.reflect)
-    implementation(libs.bundles.kotlinx.coroutines)
+    api(libs.kotlin.reflect)
+    api(libs.bundles.kotlinx.coroutines)
     testImplementation(libs.kotlin.test.junit5)
 }

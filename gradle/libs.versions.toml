@@ -7,6 +7,7 @@ druid = "1.2.28"
 jjwt = "0.12.5"
 springdoc = "3.0.3"
 mysql = "9.4.0"
+aop = "3.5.8"
 
 [libraries]
 # Kotlin
@@ -17,7 +18,7 @@ kotlinx-coroutines-reactor = { module = "org.jetbrains.kotlinx:kotlinx-coroutine
 
 # Spring Boot starters
 spring-boot-starter = { module = "org.springframework.boot:spring-boot-starter" }
-spring-aop = { module = "org.springframework:spring-aop" }
+spring-aop = { module = "org.springframework.boot:spring-boot-starter-aop", version.ref = "aop" }
 spring-boot-starter-web = { module = "org.springframework.boot:spring-boot-starter-web" }
 spring-boot-starter-jdbc = { module = "org.springframework.boot:spring-boot-starter-jdbc" }
 spring-boot-starter-validation = { module = "org.springframework.boot:spring-boot-starter-validation" }

@@ -1,0 +1,21 @@
+2026-05-18 15:10:58.693 [main] INFO  c.b.k.KtsBootstrapApplicationKt - Starting KtsBootstrapApplicationKt using Java 21.0.9 with PID 14129 (/Users/mac/project/kts_bootstrap/bootstrap/build/classes/kotlin/main started by mac in /Users/mac/project/kts_bootstrap)
+2026-05-18 15:10:58.694 [main] INFO  c.b.k.KtsBootstrapApplicationKt - The following 1 profile is active: "dev"
+2026-05-18 15:10:58.982 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-05-18 15:10:59.172 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-18 15:10:59.172 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-05-18 15:10:59.183 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 3 ms. Found 0 Redis repository interfaces.
+2026-05-18 15:10:59.538 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-05-18 15:10:59.544 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-18 15:10:59.545 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-18 15:10:59.545 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-18 15:10:59.562 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 854 ms
+2026-05-18 15:11:00.076 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2026-05-18 15:11:00.411 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-05-18 15:11:00.853 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-05-18 15:11:00.896 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-18 15:11:00.900 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-05-18 15:11:00.905 [main] INFO  c.b.k.KtsBootstrapApplicationKt - Started KtsBootstrapApplicationKt in 2.396 seconds (process running for 2.684)
+2026-05-18 15:11:01.483 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-18 15:11:01.483 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-05-18 15:11:01.485 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-05-18 15:11:19.537 [tomcat-handler-7] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 238 ms

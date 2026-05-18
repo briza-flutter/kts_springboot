@@ -5,8 +5,8 @@ plugins {
 }
 
 dependencies {
-    implementation(project(":web"))
-    implementation(project(":infrastructure"))
+    api(project(":web"))
+    api(project(":infrastructure"))
     implementation(libs.spring.boot.starter.actuator)
 
     testImplementation(libs.spring.boot.starter.test)
