@@ -4,10 +4,8 @@ plugins {
 }
 
 dependencies {
-    implementation(project(":domain"))
+    api(project(":domain"))
     implementation(libs.spring.context)
-    implementation(libs.spring.boot.starter.jdbc)
-
     testImplementation(libs.spring.boot.starter.test)
     testImplementation(libs.kotlin.test.junit5)
 }

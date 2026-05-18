@@ -4,7 +4,7 @@ plugins {
 }
 
 dependencies {
-    implementation(project(":application"))
+    api(project(":application"))
     implementation(libs.spring.boot.starter.web)
     implementation(libs.spring.boot.starter.validation)
     implementation(libs.spring.boot.starter.security)

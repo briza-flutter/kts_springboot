@@ -6,9 +6,9 @@ plugins {
 }
 
 dependencies {
-    implementation(project(":domain"))
+    api(project(":domain"))
     implementation(libs.spring.boot.starter)
-    implementation(libs.spring.boot.starter.aop)
+    implementation(libs.spring.aop)
     implementation(libs.spring.boot.starter.jdbc)
     implementation(libs.spring.boot.starter.data.redis)
     implementation(libs.jackson.module.kotlin)
